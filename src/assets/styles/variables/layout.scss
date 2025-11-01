@@ -1,0 +1,34 @@
+// 布局变量-容器最大最小宽度
+$container-max-width: 1200px; // 全局容器最大宽度
+$container-min-width: 320px !default; // 容器最小宽度（避免极端窄屏时内容挤压）
+// 布局变量-容器内边距（左右留白，适配移动端）
+$container-padding: 1.5rem !default; // 桌面端内边距
+$container-padding-mobile: 1rem !default; // 移动端内边距
+// 布局变量-侧边栏和主内容的间距
+$spacing-sidebar-main: 24px !default; // 桌面端
+$spacing-sidebar-main-tablet: 16px !default; // 平板端
+$spacing-sidebar-main-mobile: 12px !default; // 移动端
+// 布局变量-侧边栏隐藏时的主内容区单边间距
+$spacing-main-single: 0 !default; // 无侧边栏时主内容区左右间距（通常为0）
+// 布局变量-响应式
+$breakpoint-mobile: 768px !default; // 移动端（≤768px）
+$breakpoint-tablet: 1024px !default; // 平板（≤1024px）
+$breakpoint-desktop: 1280px !default; // 桌面（≤1280px）
+// 布局变量-间距
+$spacing-xs: 0.5rem !default; // 8px（小间距，如按钮内边距）
+$spacing-sm: 1rem !default; // 16px（中等间距，如卡片内边距）
+$spacing-md: 1.5rem !default; // 24px（大间距，如区块间距）
+$spacing-lg: 2rem !default; // 32px（更大间距，如页面上下边距）
+$spacing-xl: 3rem !default; // 48px（超大间距，如首页Banner）
+// 布局变量-特殊间距
+$spacing-sidebar-main: $spacing-md !default; // 侧边栏与主内容间距
+$spacing-card: $spacing-sm !default; // 卡片内边距
+// 布局变量-圆角
+$radius-sm: 0.25rem !default; // 4px（按钮、输入框）
+$radius-md: 0.5rem !default; // 8px（卡片、区块）
+$radius-lg: 1rem !default; // 16px（大区块、弹窗）
+$radius-full: 9999px !default; // 圆形（头像、徽章）
+// 布局变量-阴影
+$shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05) !default; // 轻微（按钮）
+$shadow-md: 0 4px 6px rgba(0, 0, 0, 0.05) !default; // 中等（卡片）
+$shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.07) !default; // 强烈（弹窗）

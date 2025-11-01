@@ -1,0 +1,86 @@
+@use "../variables/index.scss" as vars;
+
+// 文章卡片样式
+.article-card {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  }
+
+  .article-img {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+
+  .article-content {
+    padding: 1.2rem;
+
+    .article-title {
+      font-size: vars.$font-size-xl;
+      margin: 0 0 0.8rem 0;
+      color: vars.$color-text-primary;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: vars.$color-primary;
+      }
+    }
+
+    .article-date {
+      font-size: vars.$font-size-sm;
+      color: vars.$color-text-placeholder;
+      margin: 0 0 0.8rem 0;
+    }
+
+    .article-desc {
+      font-size: vars.$font-size-base;
+      color: vars.$color-text-secondary;
+      margin: 0 0 1rem 0;
+      line-height: 1.6;
+      display: -webkit-box;
+      line-clamp: 2; // 最多显示2行
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 0.8rem;
+      border-top: 1px solid #f0f0f0;
+
+      .article-tag {
+        font-size: vars.$font-size-sm;
+        color: vars.$color-primary;
+        background-color: rgba(55, 125, 255, 0.1);
+        padding: 0.2rem 0.6rem;
+        border-radius: 4px;
+      }
+
+      .article-stats {
+        display: flex;
+        gap: vars.$spacing-sm;
+        font-size: vars.$font-size-sm;
+        color: vars.$color-text-placeholder;
+      }
+    }
+  }
+}

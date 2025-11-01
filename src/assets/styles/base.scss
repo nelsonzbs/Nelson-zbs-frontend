@@ -1,0 +1,28 @@
+@use "./variables/index.scss" as vars;
+
+body {
+  background-color: vars.$color-bg-page;
+  font-size: vars.$font-size-base;
+  line-height: vars.$line-height-base;
+  color: vars.$color-text-primary;
+}
+a {
+  text-decoration: none; // 去掉下划线
+  color: inherit; // 去掉默认颜色
+  cursor: pointer;
+}
+
+a:visited {
+  color: inherit; // 去掉"已访问"状态的默认紫色
+}
+
+a:active {
+  color: inherit; // 去掉"点击中"状态的默认样式
+}
+
+:root {
+  --el-border-color: #194771;
+  // 可选：同时调整边框 hover/focus 状态的变量（若需要）
+  --el-border-color-hover: #194771; // hover 时的边框色
+  --el-border-color-light: #8bbbec; // 更浅的边框色（用于次要元素）
+}

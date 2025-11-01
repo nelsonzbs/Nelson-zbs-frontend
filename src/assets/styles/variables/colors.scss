@@ -1,0 +1,30 @@
+// 颜色变量-基础背景色
+$color-bg-page: #f8f4ed !default; // 亮色背景（汉白玉）
+$color-bg-page-dark: #74716b !default; // 深色背景（汉白灰）
+$color-bg-primary: #f8f4ed !default; // 页面背景
+$color-bg-secondary: #fff !default; // 区块/卡片背景（main区域常用）
+// 颜色变量-字体色
+$color-text-primary: #000035 !default; // 主要文本（标题、正文）
+$color-text-secondary: #194771 !default; // 次要文本（描述、日期）
+$color-text-placeholder: #94a3b8 !default; // 占位符文本
+$color-text-primary-light: #194771 !default; // 主要文本-明亮版（hover）
+$color-text-primary-dark: #f8f4ed !default; // 主要文本-暗黑版（active）
+// 颜色变量-图标色
+$color-icon-primary-light: #f8f4ed !default; // 主要图标-明亮版（hover）
+$color-icon-primary-dark: #194771 !default; // 主要图标-暗黑版（active）
+$color-icon-secondary: #194771 !default; // 次要文本（描述、日期）
+$color-icon-placeholder: #94a3b8 !default; // 占位符文本
+// 颜色变量-主要功能色
+$color-primary: #194771 !default; // 主色（按钮、链接等）
+$color-primary-activate: #126bae !default; // 激活状态（按钮、链接等）
+$color-primary-rgb: #126bae !default; // 搜索框激活状态
+$color-primary-light: #6c9bca !default; // 主色亮版（hover）
+$color-primary-dark: #000035 !default; // 主色暗版（active）
+// 颜色变量-次要功能色
+$color-secondary: #126bae !default; // 次要色（按钮、链接等）
+$color-secondary-activate: #6c9bca !default; // 激活状态（按钮、链接等）
+
+$color-success: #6c9bca !default; // 成功（提交成功）
+$color-warning: #fbbd23 !default; // 警告（草稿提示）
+$color-error: #f87272 !default; // 错误（表单验证失败）
+$color-info: #8bbbec !default; // 信息（提示文本）

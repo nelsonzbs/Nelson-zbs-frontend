@@ -1,0 +1,12 @@
+// 字体变量-字号
+$font-size-xs: 0.75rem !default; // 12px（辅助文本）
+$font-size-sm: 0.875rem !default; // 14px（次要文本）
+$font-size-base: 1rem !default; // 16px（正文默认）
+$font-size-lg: 1.125rem !default; // 18px（小标题）
+$font-size-xl: 1.25rem !default; // 20px（中标题）
+$font-size-xxl: 1.5rem !default; // 24px（大标题）
+$font-size-xxxl: 2rem !default; // 32px（页面主标题）
+// 字体变量-行高
+$line-height-tight: 1.2 !default; // 紧凑（标题）
+$line-height-base: 1.5 !default; // 标准（正文）
+$line-height-loose: 1.8 !default; // 宽松（长文本/引用）
